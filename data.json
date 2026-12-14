@@ -1,7 +1,7 @@
 {
  "server": {
   "name": "Tayllox",
-  "members": 14
+  "members": 15
  },
  "month": "2026-12",
  "xp": [
@@ -28,6 +28,18 @@
    "avatar": "https://cdn.discordapp.com/avatars/1392082445121355829/2be3233b0866eef60e7e0cb8523fe4ab.png?size=128",
    "level": 2,
    "xp": 5
+  },
+  {
+   "name": "Ξ Akaloud Tv",
+   "avatar": "https://cdn.discordapp.com/avatars/1225907558653628477/8a1826f9a6f7aff3fecdf88df24b1026.png?size=128",
+   "level": 1,
+   "xp": 50
+  },
+  {
+   "name": "benjamin",
+   "avatar": "https://cdn.discordapp.com/avatars/1565037837957730352/f7f2e9361e8a54ce6e72580ac7b967af.png?size=128",
+   "level": 0,
+   "xp": 63
   },
   {
    "name": "LaFriteDuChnord",
@@ -64,5 +76,5 @@
   "last": []
  },
  "jobs": [],
- "updated": "2026-12-14T09:44:07+01:00"
+ "updated": "2026-12-14T09:59:07+01:00"
 }
