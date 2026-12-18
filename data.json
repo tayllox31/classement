@@ -1,7 +1,7 @@
 {
  "server": {
   "name": "Tayllox",
-  "members": 17
+  "members": 18
  },
  "month": "2026-12",
  "xp": [
@@ -9,7 +9,7 @@
    "name": "tayllox31",
    "avatar": "https://cdn.discordapp.com/avatars/1064150361188880395/5d9f4b222e1f719e8e9dc2e665ee2c7f.png?size=128",
    "level": 19,
-   "xp": 569
+   "xp": 586
   },
   {
    "name": "Pierrate",
@@ -69,9 +69,9 @@
  "clans": [
   {
    "name": "Tayllox Familie",
-   "points": 14,
+   "points": 16,
    "members": 1,
-   "week": 6
+   "week": 8
   }
  ],
  "champions": [],
@@ -82,5 +82,5 @@
   "last": []
  },
  "jobs": [],
- "updated": "2026-12-18T17:59:04+01:00"
+ "updated": "2026-12-18T22:14:05+01:00"
 }
