@@ -9,7 +9,7 @@
    "name": "tayllox31",
    "avatar": "https://cdn.discordapp.com/avatars/1064150361188880395/5d9f4b222e1f719e8e9dc2e665ee2c7f.png?size=128",
    "level": 19,
-   "xp": 531
+   "xp": 569
   },
   {
    "name": "Pierrate",
@@ -36,6 +36,12 @@
    "xp": 50
   },
   {
+   "name": "91val91",
+   "avatar": "https://cdn.discordapp.com/avatars/1166991710514061364/dc609623a0dd9737054d723d3d703d6b.png?size=128",
+   "level": 1,
+   "xp": 48
+  },
+  {
    "name": "benjamin",
    "avatar": "https://cdn.discordapp.com/avatars/1565037837957730352/7e56d9c4a5a4710ccd97fbd43f3cacda.png?size=128",
    "level": 0,
@@ -58,20 +64,14 @@
    "avatar": "https://cdn.discordapp.com/avatars/223189937573462017/12d98a7ca8809e0d1902b0824f890d72.png?size=128",
    "level": 0,
    "xp": 22
-  },
-  {
-   "name": "91val91",
-   "avatar": "https://cdn.discordapp.com/avatars/1166991710514061364/dc609623a0dd9737054d723d3d703d6b.png?size=128",
-   "level": 0,
-   "xp": 17
   }
  ],
  "clans": [
   {
    "name": "Tayllox Familie",
-   "points": 12,
+   "points": 14,
    "members": 1,
-   "week": 4
+   "week": 6
   }
  ],
  "champions": [],
@@ -82,5 +82,5 @@
   "last": []
  },
  "jobs": [],
- "updated": "2026-12-18T17:44:05+01:00"
+ "updated": "2026-12-18T17:59:04+01:00"
 }
