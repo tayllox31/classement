@@ -9,7 +9,7 @@
    "name": "tayllox31",
    "avatar": "https://cdn.discordapp.com/avatars/1064150361188880395/5d9f4b222e1f719e8e9dc2e665ee2c7f.png?size=128",
    "level": 19,
-   "xp": 1058
+   "xp": 1090
   },
   {
    "name": "Pierrate",
@@ -27,7 +27,7 @@
    "name": "Guston",
    "avatar": "https://cdn.discordapp.com/avatars/1444365014650847232/75a94a0e7c903c7a8498b6f7849fba9a.png?size=128",
    "level": 2,
-   "xp": 21
+   "xp": 53
   },
   {
    "name": "Démon",
@@ -75,9 +75,9 @@
  "clans": [
   {
    "name": "Tayllox Familie",
-   "points": 28,
+   "points": 29,
    "members": 1,
-   "week": 20
+   "week": 21
   }
  ],
  "champions": [],
@@ -88,5 +88,5 @@
   "last": []
  },
  "jobs": [],
- "updated": "2026-12-19T18:14:05+01:00"
+ "updated": "2026-12-19T18:29:04+01:00"
 }
