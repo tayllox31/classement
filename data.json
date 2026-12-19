@@ -24,16 +24,16 @@
    "xp": 443
   },
   {
+   "name": "Guston",
+   "avatar": "https://cdn.discordapp.com/avatars/1444365014650847232/75a94a0e7c903c7a8498b6f7849fba9a.png?size=128",
+   "level": 2,
+   "xp": 21
+  },
+  {
    "name": "Démon",
    "avatar": "https://cdn.discordapp.com/avatars/1392082445121355829/2be3233b0866eef60e7e0cb8523fe4ab.png?size=128",
    "level": 2,
    "xp": 5
-  },
-  {
-   "name": "Guston",
-   "avatar": "https://cdn.discordapp.com/avatars/1444365014650847232/75a94a0e7c903c7a8498b6f7849fba9a.png?size=128",
-   "level": 1,
-   "xp": 140
   },
   {
    "name": "Ξ Akaloud Tv",
@@ -88,5 +88,5 @@
   "last": []
  },
  "jobs": [],
- "updated": "2026-12-19T17:59:04+01:00"
+ "updated": "2026-12-19T18:14:05+01:00"
 }
