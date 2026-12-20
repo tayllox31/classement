@@ -9,7 +9,7 @@
    "name": "tayllox31",
    "avatar": "https://cdn.discordapp.com/avatars/1064150361188880395/5d9f4b222e1f719e8e9dc2e665ee2c7f.png?size=128",
    "level": 19,
-   "xp": 2116
+   "xp": 2156
   },
   {
    "name": "Pierrate",
@@ -77,21 +77,21 @@
    "name": "Tayllox Familie",
    "points": 114,
    "members": 1,
-   "week": 106
+   "week": 0
   }
  ],
  "champions": [],
  "war": {
-  "week": "2026-W51",
+  "week": "2026-W52",
   "min_points": 50,
-  "current": [
+  "current": [],
+  "last": [
    {
     "name": "Tayllox Familie",
     "points": 106
    }
-  ],
-  "last": []
+  ]
  },
  "jobs": [],
- "updated": "2026-12-19T19:44:04+01:00"
+ "updated": "2026-12-21T00:14:05+01:00"
 }
