@@ -77,21 +77,16 @@
    "name": "Tayllox Familie",
    "points": 115,
    "members": 1,
-   "week": 1
+   "week": 0
   }
  ],
  "champions": [],
  "war": {
-  "week": "2026-W52",
+  "week": "2026-W53",
   "min_points": 50,
   "current": [],
-  "last": [
-   {
-    "name": "Tayllox Familie",
-    "points": 106
-   }
-  ]
+  "last": []
  },
  "jobs": [],
- "updated": "2026-12-23T20:59:05+01:00"
+ "updated": "2026-12-28T00:14:05+01:00"
 }
